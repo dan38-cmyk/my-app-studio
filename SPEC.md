@@ -209,3 +209,21 @@ Local preview: `http://127.0.0.1:8000`. This is not a submission or production U
 | APP-001 | [Issue #2](https://github.com/dan38-cmyk/my-app-studio/issues/2), [PR #5](https://github.com/dan38-cmyk/my-app-studio/pull/5) | [check](https://github.com/dan38-cmyk/my-app-studio/actions/runs/42325363444/job/128259261842), [windows](https://github.com/dan38-cmyk/my-app-studio/actions/runs/42325363444/job/128259262030) | PR merged, issue closed; [main run](https://github.com/dan38-cmyk/my-app-studio/actions/runs/42325746946) passed both jobs. |
 | APP-002 | [Issue #3](https://github.com/dan38-cmyk/my-app-studio/issues/3), [PR #6](https://github.com/dan38-cmyk/my-app-studio/pull/6) | [check](https://github.com/dan38-cmyk/my-app-studio/actions/runs/42325867355/job/128260893554), [windows](https://github.com/dan38-cmyk/my-app-studio/actions/runs/42325867355/job/128260893143) | PR merged, issue closed; [main run](https://github.com/dan38-cmyk/my-app-studio/actions/runs/42326135929) passed both jobs. |
 | APP-003 | [Issue #4](https://github.com/dan38-cmyk/my-app-studio/issues/4), [PR #7](https://github.com/dan38-cmyk/my-app-studio/pull/7) | Local full checks passed; inspect [latest PR check and windows results](https://github.com/dan38-cmyk/my-app-studio/pull/7/checks). | Verify PR merge, issue closure and final main checks after approval. |
+
+## Review 2 — Hosted portfolio
+
+Hosted portfolio: https://dan38.duckdns.org/
+
+Changed: focused the introduction on early-career data analyst roles, added a
+Projects section and navigation, linked the individual RAG research, and marked
+the operational-data case study and unfinished RAG coverage as in progress.
+PGIM's data-quality, reporting and validation responsibilities shaped the emphasis
+on operational data work and inspectable evidence.
+
+Checked: five existing foundation tests passed locally. Daniel deployed the
+portfolio, obtained a valid HTTPS certificate using Certbot, and reported
+“website looks good” after opening the hosted page. A comprehensive hosted
+mobile/navigation check has not been documented.
+
+AI drafted the content changes and deployment commands; Daniel ran the server
+commands and inspected the hosted website. No new career metrics were added.

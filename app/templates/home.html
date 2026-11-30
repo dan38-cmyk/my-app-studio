@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
 <section class="hero" aria-labelledby="hero-title">
-<p class="eyebrow">Daniel Nizami / Operations · Technology · Project delivery</p>
+<p class="eyebrow">Daniel Nizami / Operations · Data analysis · Data quality</p>
 <h1 id="hero-title">{{ brand.headline }}</h1><p class="lede">{{ brand.summary }}</p>
 <a class="button" href="#experience">See my experience <span aria-hidden="true">↘</span></a>
 <p class="hero-note">B.S. in Information Technology candidate, NJIT · Associate in Computer Science, Bergen Community College</p></section>
@@ -35,7 +35,13 @@
 <h3>Data &amp; business tools</h3><p>Microsoft Excel, SQL and Fishbowl Inventory, with experience building performance dashboards and improving inventory data accuracy.</p>
 <h3>Programming &amp; web foundations</h3><p>Python, Java, C++, JavaScript, HTML and CSS, supported by coursework and ongoing application projects.</p>
 <h3>Communication</h3><p>English and Dari; experience translating process changes into clear guidance for teams.</p></section>
-<section id="contact" class="portfolio-card"><span class="card-number">04 / Connect</span><h2>Contact</h2><p>Looking for someone who understands operations and is building the technical skills to improve them? I’m interested in IT operations, technical project management and program management opportunities where I can put both backgrounds to work.</p><a class="text-link" href="https://github.com/dan38-cmyk">Visit my GitHub profile →</a><p class="muted">Explore my project repositories and development work on GitHub.</p></section>
+<section id="projects" class="portfolio-card" aria-labelledby="projects-title">
+<h2 id="projects-title">Projects</h2>
+<article><h3>SQL and pandas learning assistant</h3><p>First working local version: PostgreSQL 18 documentation is imported into SQLite, keyword retrieval locates stored passages, and OpenAI generates a cited explanation. An actual WHERE/HAVING check is recorded. pandas coverage and public hosting are in progress.</p><a class="text-link" href="https://github.com/dan38-cmyk/RAG-Research">Research and code</a></article>
+<article><h3>Operational data quality · case study in progress</h3><p>My delivery-accuracy and defect-dashboard experience provides the context for a case study about defining metrics, investigating discrepancies and communicating findings. The detailed case study is still being prepared.</p></article>
+<p>My career research compares PGIM’s Data Analytics &amp; Governance posting with developer roles. The posting’s emphasis on data quality, reporting and validation shaped my decision to feature operational data work and inspectable source evidence.</p><a class="text-link" href="https://dan38-cmyk.github.io/Career-Research/">Employer comparisons and portfolio decisions</a>
+</section>
+<section id="contact" class="portfolio-card"><span class="card-number">04 / Connect</span><h2>Contact</h2><p>Looking for someone who understands operations and is building the technical skills to improve them? I’m interested in early-career data analyst opportunities where operational experience and careful analysis can support business decisions.</p><a class="text-link" href="https://github.com/dan38-cmyk">Visit my GitHub profile →</a><p class="muted">Explore my project repositories and development work on GitHub.</p></section>
 </div>
 <section id="next" class="panel" aria-labelledby="next-title"><p class="eyebrow">Member area</p>
 {% if features.accounts %}<h2 id="next-title">A private space to continue.</h2><p>Create a local account to access the member dashboard. The portfolio above stays public.</p><a class="text-link" href="/signup">Create an account ↗</a> <a class="text-link" href="/login">Log in</a>

@@ -227,3 +227,13 @@ mobile/navigation check has not been documented.
 
 AI drafted the content changes and deployment commands; Daniel ran the server
 commands and inspected the hosted website. No new career metrics were added.
+
+
+## Review 3 - Checked release
+
+- **Hosted portfolio, December 1:** AI opened the existing hosted homepage at https://dan38.duckdns.org/. Keyboard Tab made the skip link and Home navigation focus visible. At an emulated 390px width, the navigation wrapped and the introduction was readable in the visible viewport. This was a limited visual check, not a full accessibility audit or a physical-phone test.
+- **Local changes, not yet deployed:** Imported the work-history descriptions, profile photo, LinkedIn link and IS 117 project link from the IS 117 portfolio; corrected the Area Manager I start date to August 2020; and drafted individual and group project summaries with links to the RAG app, evidence, shared group record and contribution record. The group record describes a plan; there is no claimed group demo.
+- **Link checks:** AI received HTTP 200 from the RAG app, RAG repository, shared group repository, contribution record, career-research site and GitHub contact profile. These were direct destination checks; the new links have not yet been checked in the hosted portfolio.
+- **My computer / AI-run tests:** Focused check: six tests passed. Full local check: formatting and lint passed; 96 foundation tests passed, two skipped, and one could not create a Windows symbolic link (WinError 1314); 18 contracts and two Chromium journeys passed. The run also reported one upstream Starlette deprecation warning.
+- **CI:** The existing main-branch Check workflow passed at commit `39e3f6ff` ([run](https://github.com/dan38-cmyk/my-app-studio/actions/runs/46528942882)). This result predates the local changes and does not test them.
+- **Pending:** Publish and deploy the descriptions Daniel reviewed against the IS117 portfolio; repeat the link, keyboard and phone-size checks against the actual release. AI drafted the changes and performed these observations; no new learner observation or peer review is claimed.

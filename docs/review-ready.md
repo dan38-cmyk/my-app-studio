@@ -1,6 +1,10 @@
 # Final demo and Improve preparation · December 6, 2026
 
-## Review-preparation scope
+## Verified rollout follow-up
+
+On December 6, AI verified that all four article routes on `https://dan38.duckdns.org` return the expected page content, and that the new RAG interface and evidence-only request work at `http://159.223.105.162`. [Six public rollout checks](evidence/review4-deployment.json) and [six hosted browser checks](evidence/review4-hosted-browser.json) passed. The browser checks include all four portfolio routes at 390px and the RAG source/evidence view. No paid model call was made, and no human peer review or class presentation is inferred. These results supersede the not-yet-deployed status in the preparation notes below; the group component remains separately prepared and unintegrated.
+
+## Original review-preparation scope
 
 Prepared on `review4-ready` from the latest `origin/main`, preserving earlier release evidence. This update adds direct portfolio case-study pages and an individual submission hub. It corrects the group summary to describe the working shared release rather than the historical plan.
 

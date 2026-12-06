@@ -1,5 +1,11 @@
 # Conversation evidence
 
+## Review preparation · December 6, 2026
+
+- Reviewed summary: Daniel supplied the career evidence and chose the data-analyst direction; earlier records document his RAG setup/deployment checks. Daniel and Megan agreed to prepare separate pieces and combine them.
+- Assistance: AI prepared the new project articles, interface/component code and automated checks. The new personal walkthrough, Megan’s review/retry and group-component integration remain pending.
+- Accuracy/publication review: Daniel approved this summary and authorized only the named review branches in his three repositories. This does not authorize merging, live deployment or changes to Megan’s repository.
+
 Short AI-assisted summary, not a transcript or grade. Observations and decisions below are paraphrases of my replies, with grammar edits. Missing contributions remain Pending. The learner authorized publication after the final pre-push checks. Original missing predictions remain explicit.
 
 **Writing assistance:** AI helped make my statements grammatically correct.

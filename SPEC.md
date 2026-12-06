@@ -1,5 +1,11 @@
 # App Studio decisions
 
+## Current final-review preparation · December 6, 2026
+
+The authoritative preparation update is [docs/review-ready.md](docs/review-ready.md). New local routes provide the project hub and separate portfolio, SQL-assistant and group articles. The group article now links the actual working Lecture to Learning release. Prior Plan and release notes below retain their original stage context.
+
+Checks: Black/Pylint passed; 97 foundation tests passed, 2 skipped and 1 Windows symbolic-link permission failure; 18 contracts and 3 Chromium journeys passed. The full local command is not green. New routes and article layouts were inspected locally at desktop/narrow widths. New deployment, learner observation and Improve peer fix/retry remain pending. No server or deployment pipeline was changed.
+
 ## Review 1 · Individual planning record
 
 This section extends the existing record for the November 17, 2026 Plan review. It does not declare completion of the review or change application behavior.

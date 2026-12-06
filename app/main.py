@@ -85,6 +85,25 @@ def create_app(settings=None):
             request=request, name="api.html", context={}
         )
 
+    @application.get("/projects", include_in_schema=False)
+    def projects(request: Request):
+        return application.state.templates.TemplateResponse(
+            request=request, name="projects.html", context={}
+        )
+
+    @application.get("/projects/{slug}", include_in_schema=False)
+    def project_article(request: Request, slug: str):
+        articles = {
+            "portfolio": "project_portfolio.html",
+            "sql-assistant": "project_sql.html",
+            "lecture-to-learning": "project_group.html",
+        }
+        if slug not in articles:
+            return JSONResponse({"detail": "Not found"}, status_code=404)
+        return application.state.templates.TemplateResponse(
+            request=request, name=articles[slug], context={}
+        )
+
     @application.get("/health")
     def health():
         return {"status": "ok", "mode": settings.mode}

@@ -87,6 +87,28 @@ def server(tmp_path_factory):
                 process.wait(timeout=5)
 
 
+def test_article_navigation_and_narrow_layout(page, server):
+    """A reviewer reaches both individual articles and the group article directly."""
+    page.goto(server.url + "/projects")
+    page.get_by_role("link", name="Read the SQL assistant case study").click()
+    expect(page.get_by_role("heading", level=1)).to_have_text(
+        "Ask a question. Inspect the evidence."
+    )
+    expect(
+        page.get_by_role("link", name="Try the hosted SQL assistant")
+    ).to_have_attribute("href", "http://159.223.105.162/")
+    page.set_viewport_size({"width": 390, "height": 844})
+    for path in (
+        "/projects",
+        "/projects/portfolio",
+        "/projects/sql-assistant",
+        "/projects/lecture-to-learning",
+    ):
+        page.goto(server.url + path)
+        expect(page.get_by_role("heading", level=1)).to_be_visible()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+
+
 def test_homepage_keyboard_and_mobile_layout(page, server):
     """Check real rendering/navigation, including a narrow viewport and keyboard."""
     page.goto(server.url)
